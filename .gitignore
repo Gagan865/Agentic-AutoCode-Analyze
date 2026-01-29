@@ -1,0 +1,6 @@
+node_modules/
+repos/
+.env
+dist/
+build/
+npm-debug.log*

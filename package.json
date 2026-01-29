@@ -1,0 +1,17 @@
+{
+  "name": "auto-code-analyzer-hybrid-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "node server/index.js",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2",
+    "simple-git": "^3.22.0"
+  }
+}
